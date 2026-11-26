@@ -1,9 +1,7 @@
 {
   "recommendations": [
-    "redhat.vscode-kaoto",
-    "redhat.vscode-yaml",
-    "redhat.vscode-apache-camel",
-    "redhat.vscode-debug-adapter-apache-camel",
-    "redhat.vscode-camelk"
+    "redhat.vscode-quarkus",
+    "redhat.apache-camel-extension-pack",
+    "sst-dev.opencode"
   ]
 }
