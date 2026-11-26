@@ -10,9 +10,19 @@
             expression:
               constant:
                 expression: resource:classpath:orders.csv
+            description: loadOrderCSV
+        - log:
+            id: log-2611
+            message: Input order CSV:\n${body}
+            description: logOrderCSV
         - unmarshal:
             dfdl:
               schemaUri: orders.dfdl.xsd
+            description: daffodilCSVtoXML
+        - log:
+            id: log-9758
+            message: Daffodiled order XML:\n${body}
+            description: logOrderXML
         - step:
             id: kaoto-datamapper-3148ebc4
             steps:
@@ -21,5 +31,7 @@
                   uri: xslt-saxon:kaoto-datamapper-3148ebc4.xsl
                   parameters:
                     failOnNullBody: false
+            description: createInvoice
         - log:
-            message: ${body}
+            message: Output invoice XML:\n${body}
+            description: logInvoiceXML
