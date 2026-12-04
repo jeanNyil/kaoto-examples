@@ -17,3 +17,4 @@ buildNumber.properties
 .classpath
 .camel-jbang
 **/tmp
+.gortex/
